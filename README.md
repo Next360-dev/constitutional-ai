@@ -162,6 +162,12 @@ Ask follow-up questions to the Constitutional Bench about their decision!
 
 ---
 
+## 📚 Documentation
+
+- [RAG and Vector Concepts](docs/RAG_AND_VECTORS.md): embeddings, vector search, chunking, retrieval, evaluation, and the plan for Nyaya AI's RAG pipeline.
+
+---
+
 ## 📁 Project Structure
 
 ```
